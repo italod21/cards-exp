@@ -14,7 +14,7 @@ body {
     flex-direction: row;
     justify-content: center;
     align-items: center;
-    gap: 10px;
+    gap: 9px;
     background: linear-gradient(90deg, rgb(136, 49, 150),rgb(60, 4, 105));
 
     .card {
